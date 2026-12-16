@@ -1,0 +1,20 @@
+:root {
+  --bg: #f3efe6;
+  --paper: #fffdf9;
+  --accent: #c84b31;
+  --ink: #2c2a29;
+  --muted: #7a736e;
+}
+
+* box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Serif TC", "PingFang TC", serif;
+  background: var(--bg);
+  color: var(--ink);
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
