@@ -6,15 +6,78 @@
   --muted: #7a736e;
 }
 
-* box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  min-height: 100vh;
   font-family: "Noto Serif TC", "PingFang TC", serif;
   background: var(--bg);
   color: var(--ink);
   display: flex;
   justify-content: center;
+  align-items: center;
   padding: 20px;
+}
+
+.calendar-card {
+  background: var(--paper);
+  width: 100%;
+  max-width: 340px;
+  padding: 36px 28px;
+  border-radius: 12px;
+  border-top: 12px solid var(--accent);
+  box-shadow: 0 12px 30px rgba(44, 42, 41, 0.1);
+  text-align: center;
+}
+
+#month {
+  font-size: 1.1rem;
+  color: var(--muted);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+#day {
+  font-size: 5.5rem;
+  font-weight: bold;
+  line-height: 1.1;
+  color: var(--accent);
+  margin: 8px 0;
+}
+
+#weekday {
+  font-size: 1.1rem;
+  color: var(--ink);
+  letter-spacing: 3px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px dashed #dcd6cc;
+}
+
+#quote {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0 0 32px 0;
+  min-height: 3.4em;
+}
+
+#tear-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-family: inherit;
+  letter-spacing: 2px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#tear-btn:active {
+  opacity: 0.85;
+  transform: scale(0.98);
 }
